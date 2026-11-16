@@ -220,7 +220,7 @@ const SERVICES = [
 		to: "/inscription",
 		action: "Réserver un séjour",
 		hint: "Nécessite un compte",
-		image: "",
+		image: "/residence-1.jpeg",
 	},
 ] as const;
 
